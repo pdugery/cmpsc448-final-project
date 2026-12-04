@@ -1,0 +1,92 @@
+[
+  {
+    "id": "discount-and-tax",
+    "problem": "A $120 coat is marked down by 15%. Then a 5% sales tax is applied to the sale price. How many dollars does it cost after tax?",
+    "answer": "107.10"
+  },
+  {
+    "id": "opposite-percent-changes",
+    "problem": "A $60 pair of shoes goes up in price by 25%. The store then discounts the new price by 20%. What is the final price in dollars?",
+    "answer": "60"
+  },
+  {
+    "id": "fixed-coupon-before-tax",
+    "problem": "A lamp costs $90. You use a $15 coupon before sales tax is calculated. Sales tax is 6%. What is your total in dollars?",
+    "answer": "79.50"
+  },
+  {
+    "id": "discount-plus-shipping",
+    "problem": "You order a $48 chair with a 25% discount on the chair. Shipping is an additional $5. What is the total in dollars?",
+    "answer": "41"
+  },
+  {
+    "id": "reverse-discount",
+    "problem": "A backpack costs $51 after a 15% discount. What was the original price in dollars?",
+    "answer": "60"
+  },
+  {
+    "id": "fraction-of-savings",
+    "problem": "Jules sets aside three eighths of a $240 paycheck for a trip. Jules uses $30 of those savings to buy a bus ticket. How many dollars are left in the trip fund?",
+    "answer": "60"
+  },
+  {
+    "id": "budget-remaining",
+    "problem": "A garden club has $135. It buys four bags of soil at $18 each and three packets of seeds at $8 each. How many dollars are left?",
+    "answer": "39"
+  },
+  {
+    "id": "tip-and-split",
+    "problem": "Three friends split a $42 restaurant bill equally after adding a 20% tip. How many dollars does each friend pay?",
+    "answer": "16.80"
+  },
+  {
+    "id": "tip-base",
+    "problem": "A delivery order has $54 of food and a $6 delivery fee. The customer tips 20% of the food cost. What is the total in dollars including the fee and tip?",
+    "answer": "70.80"
+  },
+  {
+    "id": "two-driving-legs",
+    "problem": "A delivery driver travels at 36 miles per hour for half an hour, then at 54 miles per hour for an hour and a half. How many miles does the driver travel?",
+    "answer": "99"
+  },
+  {
+    "id": "fuel-consumption",
+    "problem": "A car gets 30 miles per gallon for the first 180 miles and 40 miles per gallon for the next 120 miles. How many gallons does it use in total?",
+    "answer": "9"
+  },
+  {
+    "id": "minutes-to-hours",
+    "problem": "A cyclist rides for 2 hours and 15 minutes at a constant 18 miles per hour. How many miles does the cyclist ride?",
+    "answer": "40.5"
+  },
+  {
+    "id": "weighted-average",
+    "problem": "On the same test, 15 students have an average score of 80 points and 5 students have an average score of 96 points. What is the average for all 20 students in points?",
+    "answer": "84"
+  },
+  {
+    "id": "recipe-scaling",
+    "problem": "A recipe serves 8 people and requires 2.5 cups of flour. How many cups of flour are needed to make the same recipe for 14 people?",
+    "answer": "4.375"
+  },
+  {
+    "id": "ticket-count",
+    "problem": "Adult tickets cost $12 and child tickets cost $7. A family buys 10 tickets for a total of $100. How many adult tickets did they buy?",
+    "answer": "6"
+  },
+  {
+    "id": "fraction-of-remainder",
+    "problem": "A box holds 24 apples. You give away a third of them in the morning and a quarter of the remaining apples in the afternoon. How many apples are left?",
+    "answer": "12"
+  },
+  {
+    "id": "compound-interest",
+    "problem": "A $400 deposit earns 5% interest per year, compounded annually. With no additional deposits or withdrawals, what is the dollar balance after two years?",
+    "answer": "441"
+  },
+  {
+    "id": "changing-denominator",
+    "problem": "A jar has 27 red beads among 45 beads total. You add 15 blue beads. What percentage of the beads are red now? Give the answer as a number from 0 to 100.",
+    "answer": "45"
+  }
+]
